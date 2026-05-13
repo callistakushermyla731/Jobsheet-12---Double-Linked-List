@@ -72,23 +72,33 @@ public class DoubleLinkedList04 {
 
     public void removeFirst() {
         if (isEmpty()) {
-            System.out.println("Linked list kosong.");
-        } else if (head == tail) {
-            head = tail = null;
+            System.out.println("Linked List kosong.");
         } else {
-            head = head.next;
-            head.prev = null;
+            System.out.println("Data yang dihapus:");
+            head.data.tampil();
+
+            if (head == tail) {
+                head = tail = null;
+            } else {
+                head = head.next;
+                head.prev = null;
+            }
         }
     }
 
     public void removeLast() {
         if (isEmpty()) {
-            System.out.println("Linked list kosong.");
-        } else if (head == tail) {
-            head = tail = null;
+            System.out.println("Linked List kosong.");
         } else {
-            tail = tail.prev;
-            tail.next = null;
+            System.out.println("Data yang dihapus:");
+            tail.data.tampil();
+
+            if (head == tail) {
+                head = tail = null;
+            } else {
+                tail = tail.prev;
+                tail.next = null;
+            }
         }
     }
 
@@ -105,4 +115,6 @@ public class DoubleLinkedList04 {
             current = current.prev;
         }
     }
+
+    
 }

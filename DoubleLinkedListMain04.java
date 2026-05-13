@@ -17,7 +17,7 @@ public class DoubleLinkedListMain04 {
 
         return new Mahasiswa04(nim, nama, kelas, ipk);
     }
-    
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         DoubleLinkedList04 list = new DoubleLinkedList04();
@@ -56,6 +56,7 @@ public class DoubleLinkedListMain04 {
                     list.removeFirst();
                     break;
                 case 5:
+                    System.out.println("Data berhasil dihapus");
                     list.removeLast();
                     break;
                 case 6:
